@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traffic Light Simulator</title>
+<link rel="stylesheet" href="1.css">
+</head>
+<body>
+  <h1>Traffic Signal</h1>
+
+  <div class="signal">
+    <div class="light" id="red"></div>
+    <div class="light" id="yellow"></div>
+    <div class="light" id="green"></div>
+  </div>
+
+  <p id="message"></p>
+
+  <button class="red-btn" onclick="showLight('red')">Red</button>
+  <button class="yellow-btn" onclick="showLight('yellow')">Yellow</button>
+  <button class="green-btn" onclick="showLight('green')">Green</button>
+  <button class="next-btn" onclick="nextLight()">Next &#9654;</button>
+
+<script src="1.js"></script>
+
+</body>
+</html>
